@@ -5,7 +5,6 @@ const nextConfig: NextConfig = {
   images: {
     unoptimized: true, // disables vercel images optimization. Please you can choose a different one like cloudinary if you want to
   },
-  swcMinify: true,
   eslint: {
      // Allow production builds to successfully complete even when there is ESLint errors.
     ignoreDuringBuilds: true,

@@ -14,13 +14,10 @@ cd treexy
 ```npm install```
 
 ### Add required packages
-```npm install framer-motion @vercel/postgres moment lucide-react```
+```npm install framer-motion moment lucide-react```
 
 ### Set up environment variables
 ```cp .env.example .env.local ```
-
-### Run database migrations
-```npm run db:init```
 
 ### Start development server
 ```npm run dev```
@@ -28,20 +25,11 @@ cd treexy
 ### Environment Variables
 
 ```env
-DATABASE_URL="" 
+MONGODB_URL="" 
 NEXT_PUBLIC_APP_URL=""
 GOOGLE_API_KEY=""
 CLERK_SECRET_KEY="" 
 NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY=""
-```
-
-### Database Setup
-
-```
-# Run the initialization script to create the history table:
-
-bash
-npm run db:init
 ```
 
 ### Technologies Used
@@ -49,7 +37,7 @@ npm run db:init
 - **Frontend**: Next.js 15, React 19, TypeScript
 - **Styling**: Tailwind CSS v4, shadcn/ui
 - **Animations**: Framer Motion
-- **Database**: Vercel Postgres
+- **Database**: MongoDB
 - **Icons**: Lucide React/React Icons
 - **Code Highlighting**: Highlight.js
 - **Date/Time**: Moment.js

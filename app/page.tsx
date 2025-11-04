@@ -120,12 +120,12 @@ export default function Home() {
       <Header />
       <AuthPromptModal open={showAuthPrompt} onOpenChange={setShowAuthPrompt} />
 
-      <div className="container mx-auto px-4 py-8 max-w-7xl">
+      <div className="container mx-auto px-4 py-8 max-w-[95rem]">
         <Tabs defaultValue="editor" className="w-full">
-          <TabsList className="grid w-full grid-cols-4 mb-8">
+          <TabsList className="grid w-full grid-cols-3 mb-8">
             <TabsTrigger value="editor">Editor</TabsTrigger>
             <TabsTrigger value="templates">Templates</TabsTrigger>
-            <TabsTrigger value="customize">Customize</TabsTrigger>
+            {/* <TabsTrigger value="customize">Customize</TabsTrigger> */}
             <TabsTrigger value="history">History</TabsTrigger>
           </TabsList>
 
