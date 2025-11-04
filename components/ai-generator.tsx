@@ -5,7 +5,7 @@ import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
 import { Card } from "@/components/ui/card"
 import { toast } from "sonner"
-import { Loader2 } from "lucide-react"
+import { Loader2 } from "lucide-react"    
 
 interface AIGeneratorProps {
   onGenerate: (tree: string) => void
